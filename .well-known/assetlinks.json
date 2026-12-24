@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nada3004.twa",
+        "sha256_cert_fingerprints": ["D0:7D:DB:C6:23:44:FC:3C:0A:9B:69:0C:04:0B:91:98:3C:3E:31:3E:08:CA:D1:29:D4:51:5A:CE:AB:64:30:22"]
+      }
+    }]
